@@ -7,3 +7,4 @@ projects/*/audio/
 *.mp4
 !assets/**/*.mp4
 projects/
+*.zip
