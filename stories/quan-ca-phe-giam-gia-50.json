@@ -1,0 +1,140 @@
+{
+  "title": "Quán ế có nên giảm giá 50%? Bài học kinh doanh F&B",
+  "summary": "Minh định giảm giá 50% cả tuần để cứu quán cà phê vắng khách. Anh Hoàng chỉ ra cái bẫy của giảm giá và gợi ý cách giữ giá nhưng tăng giá trị cho khách.",
+  "show_speaker": true,
+  "voices": {
+    "Minh": "Puck",
+    "Anh Hoàng": "Charon"
+  },
+  "voice_style": "",
+  "scene_padding": 0.9,
+  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cozy modern Vietnamese small coffee shop interior with wooden tables, plants, warm lights, no watermark, no logo",
+  "characters": {
+    "Minh": "Minh, a Vietnamese coffee shop owner around 27, slim, messy short black hair, light stubble, wears a mustard yellow t-shirt and a dark brown barista apron",
+    "Anh Hoàng": "Anh Hoàng, an experienced Vietnamese businessman around 40, short neat black hair with grey at the temples, rectangular glasses, navy blue polo shirt, calm confident posture"
+  },
+  "scenes": [
+    {
+      "speaker": "Minh",
+      "narration": "Anh Hoàng ơi, ế quá rồi.",
+      "image_prompt": "Wide shot of an empty small coffee shop in the quiet afternoon, Minh sitting alone at a table sighing, holding a paper flyer, Anh Hoàng walking in through the glass door",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Em tính tung khuyến mãi giảm 50% cả tuần để kéo khách, chứ ngồi không thế này xót tiền mặt bằng lắm.",
+      "image_prompt": "Medium shot, Minh holding up a red flyer with big text \"-50%\" showing it to Anh Hoàng who looks at it with raised eyebrows, empty tables behind",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "KẾ HOẠCH CỦA MINH",
+      "overlay_value": "Giảm 50% cả tuần"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Rồi tuần sau hết giảm giá thì sao?",
+      "image_prompt": "Close-up of Anh Hoàng putting a cup of coffee down on the wooden table, looking at Minh with a serious calm gaze",
+      "characters": [
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Em kéo được một tệp khách chỉ đến vì rẻ.",
+      "image_prompt": "Medium shot, Anh Hoàng explaining with one hand gesture, Minh listening and frowning, a thought bubble above Minh showing a crowd of customers rushing in for cheap price tags",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Khi giá quay lại bình thường, họ bỏ đi, còn em thì gánh lỗ nguyên liệu.",
+      "image_prompt": "Medium shot, Minh realizing and looking worried at a pile of coffee bean bags and milk cartons in the storage corner, Anh Hoàng nodding",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Kinh doanh không phải cuộc đua xem ai bán rẻ hơn.",
+      "image_prompt": "Montage style medium shot, a customer at the counter frowning at a hastily made sloppy iced drink with spilled foam, busy rushed atmosphere",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Nếu sản phẩm không có điểm chạm,",
+      "image_prompt": "Montage style medium shot, a tired young barista staff wiping sweat behind a counter crowded with empty cups and order slips, exhausted face",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "giảm giá chỉ giúp em phá sản nhanh hơn thôi.",
+      "image_prompt": "Close-up of an open accounting ledger notebook on a table with red negative numbers and a downward red arrow, a calculator beside it, dramatic lighting",
+      "characters": [],
+      "overlay_label": "SỔ THU CHI",
+      "overlay_value": "LỖ"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Vậy thay vì giảm giá...",
+      "image_prompt": "Medium shot back in the coffee shop, Minh taking down the discount flyer from the wall and folding it, thoughtful expression",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "em giữ nguyên giá bán, nhưng tập trung nâng trải nghiệm",
+      "image_prompt": "Medium shot, Minh placing a handwritten chalkboard sign on the counter offering free handmade cookies and 100 percent satisfaction guarantee, small jar of cookies next to it",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "CÁCH MỚI",
+      "overlay_value": "Giữ giá + tăng giá trị"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "và tặng thêm giá trị nhỏ để khách nhớ tới mình?",
+      "image_prompt": "Wide shot, the coffee shop now with several happy customers smiling, one customer enjoying a coffee with a small cookie on the saucer, warm cozy lighting",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Đúng. Khách hàng không mua thứ rẻ nhất, họ mua thứ xứng đáng nhất.",
+      "image_prompt": "Close-up of Minh and Anh Hoàng clinking their coffee cups together, both smiling, warm golden light, cozy coffee shop background",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-",
+      "caption": "Khách hàng không mua thứ rẻ nhất, họ mua thứ xứng đáng nhất."
+    }
+  ],
+  "speaker_styles": {
+    "Minh": "Read aloud in Vietnamese as a young worried male coffee shop owner, natural, not too fast:",
+    "Anh Hoàng": "Read aloud in Vietnamese as a calm, wise middle-aged man with a deep voice, slow and clear:"
+  }
+}

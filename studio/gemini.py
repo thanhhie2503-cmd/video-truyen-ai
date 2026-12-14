@@ -11,6 +11,10 @@ import urllib.request
 BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
 
+class DailyQuota(Exception):
+    """Hết lượt dùng trong ngày của một model."""
+
+
 def generate(model: str, body: dict, retries: int = 6) -> dict:
     headers = {"Content-Type": "application/json"}
     key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
@@ -29,6 +33,8 @@ def generate(model: str, body: dict, retries: int = 6) -> dict:
                     f"Gói Gemini của bạn không cho dùng model {model} (giới hạn = 0). "
                     "Cần bật thanh toán (billing) trong Google AI Studio, hoặc dùng --image-provider manual."
                 ) from e
+            if e.code == 429 and "per day" in msg:
+                raise DailyQuota(model)
             if e.code in (429, 500, 503) and attempt < retries - 1:
                 wait = 20 * (attempt + 1)
                 print(f"  Gemini bận/giới hạn ({e.code}), chờ {wait}s rồi thử lại...")
@@ -61,16 +67,33 @@ def image(prompt: str, aspect: str, model: str, ref_png: bytes | None = None) ->
     return inline_bytes(resp)[0]
 
 
-def tts(text: str, voice: str, model: str, style: str = "") -> bytes:
-    """Trả về file WAV."""
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts",
+              "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts",
+              "gemini-2.5-pro-preview-tts"]
+
+
+def tts(text: str, voice: str | dict[str, str], model: str = "", style: str = "") -> bytes:
+    """Trả về file WAV. voice là tên giọng, hoặc {nhãn người nói: giọng} cho hội thoại 2 người.
+    Hết lượt trong ngày ở model này thì tự chuyển sang model TTS khác."""
     prompt = f"{style}\n{text}" if style else text
-    resp = generate(model, {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
-        },
-    })
+    if isinstance(voice, dict):
+        speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": spk, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}
+            for spk, v in voice.items()]}}
+    else:
+        speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech}}
+    models = [model] + [m for m in TTS_MODELS if m != model] if model else TTS_MODELS
+    for m in models:
+        try:
+            resp = generate(m, body)
+            break
+        except DailyQuota:
+            print(f"  {m}: hết lượt hôm nay, thử model khác...")
+    else:
+        raise SystemExit("Đã hết lượt đọc giọng miễn phí hôm nay ở mọi model Gemini. "
+                         "Thử lại ngày mai, bật thanh toán, hoặc dùng --voice-provider edge.")
     data, mime = inline_bytes(resp)
     if data[:4] != b"RIFF":  # PCM thô 24kHz -> bọc header WAV
         import io

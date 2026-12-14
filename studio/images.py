@@ -21,16 +21,17 @@ from PIL import Image, ImageDraw, ImageFont
 from .util import ROOT, find_font, scene_name
 
 
-def full_prompt(scene: dict, channel: dict) -> str:
-    cast = [f"{n}: {channel['characters'][n]}" for n in scene.get("characters", [])
-            if n in channel["characters"]]
+def full_prompt(scene: dict, channel: dict, story: dict | None = None) -> str:
+    chars = {**channel["characters"], **((story or {}).get("characters") or {})}
+    cast = [f"{n}: {chars[n]}" for n in scene.get("characters", []) if n in chars]
     parts = [scene["image_prompt"]]
     if cast:
         parts.append("Characters (keep exactly this look): " + " | ".join(cast))
     v = channel.get("video", {})
     orient = ("vertical 9:16 portrait composition, subject centered"
               if v.get("height", 0) > v.get("width", 1) else "wide 16:9 composition")
-    parts.append("Style: " + channel["art_style"] + ", " + orient)
+    style = (story or {}).get("art_style") or channel["art_style"]
+    parts.append("Style: " + style + ", " + orient)
     return "\n".join(parts)
 
 
@@ -101,7 +102,7 @@ def make_images(proj: Path, story: dict, channel: dict, provider: str | None = N
     # luôn xuất file prompt để có thể tạo ảnh thủ công
     lines = []
     for i, sc in enumerate(story["scenes"], 1):
-        lines.append(f"===== {scene_name(i)}.png =====\n{full_prompt(sc, channel)}\n")
+        lines.append(f"===== {scene_name(i)}.png =====\n{full_prompt(sc, channel, story)}\n")
     (proj / "prompts.txt").write_text("\n".join(lines), encoding="utf-8")
 
     if provider == "manual":
@@ -115,7 +116,7 @@ def make_images(proj: Path, story: dict, channel: dict, provider: str | None = N
     for i, sc in enumerate(story["scenes"], 1):
         if only_missing and existing_image(img_dir, i):
             continue
-        prompt = full_prompt(sc, channel)
+        prompt = full_prompt(sc, channel, story)
         print(f"[{i}/{len(story['scenes'])}] tạo ảnh ({provider})...")
         if provider == "placeholder":
             img = _placeholder(sc["image_prompt"], i, size)
