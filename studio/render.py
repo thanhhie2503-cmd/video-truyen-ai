@@ -57,11 +57,15 @@ def draw_subtitle(text: str, size: tuple[int, int], cfg: dict, font_path: str) -
     w, h = size
     img = Image.new("RGBA", size, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    font = ImageFont.truetype(font_path, cfg["size"])
-    lines = wrap_px(text, font, int(w * 0.84))
-    line_h = int(cfg["size"] * 1.25)
-    y = h - cfg["bottom_margin"] - line_h * len(lines)
-    stroke = max(2, cfg["size"] // 12)
+    scale = min(w, h) / 1080
+    size_px = int(cfg["size"] * scale)
+    font = ImageFont.truetype(font_path, size_px)
+    lines = wrap_px(text, font, int(w * 0.86))
+    line_h = int(size_px * 1.25)
+    # khung dọc: đặt phụ đề cao hơn để không bị giao diện TikTok che
+    margin = cfg.get("bottom_margin_vertical", 420) if h > w else cfg["bottom_margin"]
+    y = h - int(margin * scale) - line_h * len(lines)
+    stroke = max(3, size_px // 11)
     for line in lines:
         lw = font.getlength(line)
         d.text(((w - lw) / 2, y), line, font=font, fill="white",
@@ -77,12 +81,13 @@ def draw_overlay(label: str, value: str, watermark: str, size: tuple[int, int],
     w, h = size
     img = Image.new("RGBA", size, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    scale = h / 1080
+    scale = min(w, h) / 1080
     if label or value:
         f_label = ImageFont.truetype(font_path, int(cfg["label_size"] * scale))
         f_value = ImageFont.truetype(font_path, int(cfg["value_size"] * scale))
         pad = int(18 * scale)
-        x0, y0 = int(40 * scale), int(36 * scale)
+        x0 = int(40 * scale)
+        y0 = int(h * 0.09) if h > w else int(36 * scale)  # khung dọc: tránh thanh trên của TikTok
         tw = max(f_label.getlength(label or " "), f_value.getlength(value or " "))
         lh = int(cfg["label_size"] * scale * 1.3)
         vh = int(cfg["value_size"] * scale * 1.25)
@@ -93,7 +98,8 @@ def draw_overlay(label: str, value: str, watermark: str, size: tuple[int, int],
     if watermark:
         f_wm = ImageFont.truetype(font_path, int(26 * scale))
         tw = f_wm.getlength(watermark)
-        d.text((w - tw - 30 * scale, h - 50 * scale), watermark, font=f_wm,
+        wm_y = h * 0.5 if h > w else h - 50 * scale  # khung dọc: giữa cạnh phải
+        d.text((w - tw - 30 * scale, wm_y), watermark, font=f_wm,
                fill=(255, 255, 255, 200), stroke_width=2, stroke_fill=(0, 0, 0, 160))
     return img
 

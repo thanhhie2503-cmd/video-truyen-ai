@@ -1,45 +1,44 @@
 {
   "_ghi_chu": "Cấu hình chung của kênh. Mọi câu chuyện dùng chung nhân vật + phong cách vẽ này để hình ảnh đồng nhất giữa các tập.",
-
-  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cheerful Vietnamese slice-of-life comic style, detailed background of a small Vietnamese neighborhood (tin roof porch, lime-green painted house, red tile roof, coconut and banana trees, narrow concrete alley), wide 16:9 composition, no text, no letters, no watermark, no logo",
-
+  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cheerful Vietnamese slice-of-life comic style, detailed background of a small Vietnamese neighborhood (tin roof porch, lime-green painted house, red tile roof, coconut and banana trees, narrow concrete alley), no text, no letters, no watermark, no logo",
   "characters": {
     "Bin": "Bin, a Vietnamese man around 30, slim build, short spiky black hair, round black glasses, thin mustache, wears an orange zip-up rider jacket with one white stripe on the sleeves over a grey t-shirt, dark jeans, brown flip-flops; rides an old silver motorbike with an orange helmet",
     "Mẹ Bin": "Bin's mother, Vietnamese woman in her 60s, grey hair in a bun, small reading glasses, purple áo bà ba blouse, kind face",
     "Chú Sáu": "Chú Sáu, motorbike mechanic in his 50s, tanned, short grey hair, navy work shirt with rolled sleeves, grease on hands"
   },
-
   "voice": {
-    "provider": "edge",
+    "provider": "gemini",
+    "gemini_voice": "Charon",
+    "gemini_model": "gemini-3.8-flash-tts",
+    "gemini_style": "Read aloud in Vietnamese with a warm, calm storyteller voice, natural pace:",
     "name": "vi-VN-NamMinhNeural",
     "rate": "+8%",
-    "_ghi_chu": "Giọng nữ: vi-VN-HoaiMyNeural. provider 'silent' = không đọc, dùng để thử nhanh."
+    "_ghi_chu": "provider: gemini | edge | silent. Giọng Gemini khác: Puck, Kore (nữ), Aoede (nữ), Fenrir. Edge giọng nữ: vi-VN-HoaiMyNeural."
   },
-
   "image": {
     "provider": "placeholder",
     "_ghi_chu": "placeholder | manual | openai | gemini. 'manual' = bạn tự tạo ảnh (ChatGPT/Gemini/Midjourney...) rồi bỏ vào thư mục images/.",
-    "character_reference": "assets/characters/bin.png"
+    "character_reference": "assets/characters/bin.png",
+    "gemini_model": "gemini-3.1-flash-image"
   },
-
   "video": {
-    "width": 1920,
-    "height": 1080,
+    "width": 1080,
+    "height": 1920,
     "fps": 30,
     "zoom": 1.08,
     "scene_padding": 0.35,
     "watermark": "@kenh_cua_ban",
     "music": "",
-    "music_volume": 0.12
+    "music_volume": 0.12,
+    "_ghi_chu": "1080x1920 = dọc TikTok, 1920x1080 = ngang YouTube"
   },
-
   "subtitle": {
     "font": "",
-    "size": 50,
-    "max_chars_per_chunk": 80,
-    "bottom_margin": 70
+    "size": 58,
+    "max_chars_per_chunk": 60,
+    "bottom_margin": 70,
+    "bottom_margin_vertical": 420
   },
-
   "overlay": {
     "font": "",
     "label_size": 30,

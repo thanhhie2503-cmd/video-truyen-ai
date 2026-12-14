@@ -5,7 +5,7 @@ provider:
   manual       - xuất file prompts.txt; bạn tự tạo ảnh bằng ChatGPT/Gemini/Midjourney...
                  rồi lưu vào images/scene_001.png, scene_002.png ...
   openai       - gpt-image-1 (cần OPENAI_API_KEY)
-  gemini       - gemini-2.5-flash-image (cần GEMINI_API_KEY)
+  gemini       - Gemini image (cần GEMINI_API_KEY và tài khoản đã bật thanh toán)
 Nếu có ảnh nhân vật mẫu (character_reference) thì openai/gemini sẽ dùng nó để giữ nhân vật giống nhau.
 """
 from __future__ import annotations
@@ -27,7 +27,10 @@ def full_prompt(scene: dict, channel: dict) -> str:
     parts = [scene["image_prompt"]]
     if cast:
         parts.append("Characters (keep exactly this look): " + " | ".join(cast))
-    parts.append("Style: " + channel["art_style"])
+    v = channel.get("video", {})
+    orient = ("vertical 9:16 portrait composition, subject centered"
+              if v.get("height", 0) > v.get("width", 1) else "wide 16:9 composition")
+    parts.append("Style: " + channel["art_style"] + ", " + orient)
     return "\n".join(parts)
 
 
@@ -58,36 +61,27 @@ def _placeholder(prompt: str, i: int, size: tuple[int, int]) -> Image.Image:
     return img
 
 
-def _openai(prompt: str, ref: Path | None) -> Image.Image:
+def _aspect(size: tuple[int, int]) -> str:
+    w, h = size
+    return "9:16" if h > w else ("1:1" if h == w else "16:9")
+
+
+def _gemini(prompt: str, ref: Path | None, size: tuple[int, int], model: str) -> Image.Image:
+    from .gemini import image
+    data = image(prompt, _aspect(size), model, ref.read_bytes() if ref else None)
+    return Image.open(io.BytesIO(data))
+
+
+def _openai(prompt: str, ref: Path | None, size: tuple[int, int]) -> Image.Image:
     from openai import OpenAI
     client = OpenAI()
+    dim = "1024x1536" if size[1] > size[0] else "1536x1024"
     if ref:
         with open(ref, "rb") as f:
-            r = client.images.edit(model="gpt-image-1", image=[f], prompt=prompt, size="1536x1024")
+            r = client.images.edit(model="gpt-image-1", image=[f], prompt=prompt, size=dim)
     else:
-        r = client.images.generate(model="gpt-image-1", prompt=prompt, size="1536x1024")
+        r = client.images.generate(model="gpt-image-1", prompt=prompt, size=dim)
     return Image.open(io.BytesIO(base64.b64decode(r.data[0].b64_json)))
-
-
-def _gemini(prompt: str, ref: Path | None) -> Image.Image:
-    from google import genai
-    from google.genai import types
-    client = genai.Client()
-    contents: list = [prompt]
-    if ref:
-        contents.append(Image.open(ref))
-    r = client.models.generate_content(
-        model="gemini-2.5-flash-image",
-        contents=contents,
-        config=types.GenerateContentConfig(
-            response_modalities=["IMAGE"],
-            image_config=types.ImageConfig(aspect_ratio="16:9"),
-        ),
-    )
-    for part in r.candidates[0].content.parts:
-        if getattr(part, "inline_data", None) and part.inline_data.data:
-            return Image.open(io.BytesIO(part.inline_data.data))
-    raise RuntimeError("Gemini không trả về ảnh (có thể prompt bị từ chối).")
 
 
 # ---------- main ----------
@@ -126,9 +120,10 @@ def make_images(proj: Path, story: dict, channel: dict, provider: str | None = N
         if provider == "placeholder":
             img = _placeholder(sc["image_prompt"], i, size)
         elif provider == "openai":
-            img = _openai(prompt, ref_path)
+            img = _openai(prompt, ref_path, size)
         elif provider == "gemini":
-            img = _gemini(prompt, ref_path)
+            img = _gemini(prompt, ref_path, size,
+                          channel["image"].get("gemini_model", "gemini-3.1-flash-image"))
         else:
             raise SystemExit(f"provider ảnh không hợp lệ: {provider}")
         img.convert("RGB").save(img_dir / f"{scene_name(i)}.png")
