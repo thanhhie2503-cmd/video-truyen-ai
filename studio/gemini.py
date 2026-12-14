@@ -67,6 +67,8 @@ def image(prompt: str, aspect: str, model: str, ref_png: bytes | None = None) ->
     return inline_bytes(resp)[0]
 
 
+_EXHAUSTED: set[str] = set()  # model đã hết lượt trong lần chạy này
+
 TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts",
               "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts",
               "gemini-2.5-pro-preview-tts"]
@@ -86,10 +88,13 @@ def tts(text: str, voice: str | dict[str, str], model: str = "", style: str = ""
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech}}
     models = [model] + [m for m in TTS_MODELS if m != model] if model else TTS_MODELS
     for m in models:
+        if m in _EXHAUSTED:
+            continue
         try:
             resp = generate(m, body)
             break
         except DailyQuota:
+            _EXHAUSTED.add(m)
             print(f"  {m}: hết lượt hôm nay, thử model khác...")
     else:
         raise SystemExit("Đã hết lượt đọc giọng miễn phí hôm nay ở mọi model Gemini. "

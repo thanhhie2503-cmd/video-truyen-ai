@@ -1,0 +1,112 @@
+{
+  "title": "Quán đông rồi, có nên mở chi nhánh 2 ngay?",
+  "summary": "Quán của Minh bắt đầu đông, Minh muốn mở ngay chi nhánh thứ hai. Anh Hoàng nhắc phải chuẩn hóa quy trình trước khi nhân bản.",
+  "show_speaker": true,
+  "voices": {
+    "Minh": "Puck",
+    "Anh Hoàng": "Charon"
+  },
+  "speaker_styles": {
+    "Minh": "Read aloud in Vietnamese as a young worried male coffee shop owner, natural, not too fast:",
+    "Anh Hoàng": "Read aloud in Vietnamese as a calm, wise middle-aged man with a deep voice, slow and clear:"
+  },
+  "scene_padding": 0.9,
+  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cozy modern Vietnamese small coffee shop interior with wooden tables, plants, warm lights, no watermark, no logo",
+  "characters": {
+    "Minh": "Minh, a Vietnamese coffee shop owner around 27, slim, messy short black hair, light stubble, wears a mustard yellow t-shirt and a dark brown barista apron",
+    "Anh Hoàng": "Anh Hoàng, an experienced Vietnamese businessman around 40, short neat black hair with grey at the temples, rectangular glasses, navy blue polo shirt, calm confident posture"
+  },
+  "scenes": [
+    {
+      "speaker": "Minh",
+      "narration": "Anh Hoàng ơi, quán em giờ đông lắm rồi! Em tính tháng sau mở luôn chi nhánh hai.",
+      "image_prompt": "Wide shot, the coffee shop now busy and lively, Minh beaming with pride next to Anh Hoàng",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "DOANH THU THÁNG NÀY",
+      "overlay_value": "+40%"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Mừng cho em. Nhưng anh hỏi nè, quán đông là nhờ ai?",
+      "image_prompt": "Close-up of Anh Hoàng smiling but asking seriously",
+      "characters": [
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Dạ thì... nhờ em đứng quầy cả ngày, tự pha, tự canh từng ly.",
+      "image_prompt": "Medium shot, Minh behind the counter juggling many cups at once, sweating, very busy",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Vậy ở chi nhánh hai, ai sẽ là em?",
+      "image_prompt": "Close-up of Anh Hoàng pointing gently at Minh, meaningful look",
+      "characters": [
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Em... chưa nghĩ tới.",
+      "image_prompt": "Close-up of Minh frozen with a blank surprised face, a small sweat drop",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Công thức chưa ghi ra giấy, chưa có người quản lý, chưa có quy trình. Chi nhánh hai làm dở là kéo luôn tiếng của quán một.",
+      "image_prompt": "Montage medium shot, a second coffee shop with confused staff, inconsistent drinks of different colors, a customer shaking head",
+      "characters": [],
+      "overlay_label": "CHECKLIST TRƯỚC KHI MỞ",
+      "overlay_value": "Công thức • Quy trình • Quản lý"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Vậy em sẽ viết công thức chuẩn, đào tạo một bạn quản lý, cho bạn ấy tự vận hành quán một trong ba tháng.",
+      "image_prompt": "Medium shot, Minh writing a recipe binder and training a young female manager behind the counter",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "KẾ HOẠCH MỚI",
+      "overlay_value": "3 tháng chạy thử"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Khi quán chạy tốt mà không cần em, lúc đó mới mở chi nhánh hai.",
+      "image_prompt": "Wide shot, Minh relaxing at a customer table while the trained manager runs the busy counter smoothly",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Chuẩn. Muốn mở rộng thì nhân bản quy trình, đừng nhân bản sự may mắn.",
+      "image_prompt": "Close-up of Minh and Anh Hoàng clinking coffee cups, warm golden light",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-",
+      "caption": "Nhân bản quy trình, đừng nhân bản sự may mắn."
+    }
+  ]
+}

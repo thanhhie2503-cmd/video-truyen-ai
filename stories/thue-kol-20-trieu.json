@@ -1,0 +1,109 @@
+{
+  "title": "Chi 20 triệu thuê KOL hay giữ chân khách quen?",
+  "summary": "Minh định chi 20 triệu thuê người nổi tiếng quảng cáo. Anh Hoàng khuyên đầu tư vào trải nghiệm và khách quen trước.",
+  "show_speaker": true,
+  "voices": {
+    "Minh": "Puck",
+    "Anh Hoàng": "Charon"
+  },
+  "speaker_styles": {
+    "Minh": "Read aloud in Vietnamese as a young worried male coffee shop owner, natural, not too fast:",
+    "Anh Hoàng": "Read aloud in Vietnamese as a calm, wise middle-aged man with a deep voice, slow and clear:"
+  },
+  "scene_padding": 0.9,
+  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cozy modern Vietnamese small coffee shop interior with wooden tables, plants, warm lights, no watermark, no logo",
+  "characters": {
+    "Minh": "Minh, a Vietnamese coffee shop owner around 27, slim, messy short black hair, light stubble, wears a mustard yellow t-shirt and a dark brown barista apron",
+    "Anh Hoàng": "Anh Hoàng, an experienced Vietnamese businessman around 40, short neat black hair with grey at the temples, rectangular glasses, navy blue polo shirt, calm confident posture"
+  },
+  "scenes": [
+    {
+      "speaker": "Minh",
+      "narration": "Anh ơi, em định chi hai mươi triệu thuê một bạn KOL quay clip review quán.",
+      "image_prompt": "Medium shot, Minh excitedly showing Anh Hoàng a phone screen with a social media influencer profile, coffee shop background",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "NGÂN SÁCH QUẢNG CÁO",
+      "overlay_value": "20.000.000 đ"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Clip lên, khách kéo đến một lần. Rồi sao nữa?",
+      "image_prompt": "Close-up of Anh Hoàng calmly sipping coffee, skeptical look",
+      "characters": [
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Thì... khách thấy ngon sẽ quay lại chứ anh.",
+      "image_prompt": "Close-up of Minh hesitating, unsure smile",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Nếu hôm đó quán đông, pha chậm, chỗ ngồi chật, họ sẽ không quay lại. Có khi còn chê trên mạng.",
+      "image_prompt": "Montage wide shot, the coffee shop overcrowded, long waiting line, a customer frowning while typing a bad review on her phone",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": "-"
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Vậy hai mươi triệu đó em nên dùng vào đâu?",
+      "image_prompt": "Medium shot, Minh sitting down across from Anh Hoàng, leaning forward attentively",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Làm thẻ tích điểm, ly thứ mười miễn phí. Dạy nhân viên nhớ tên và món quen của khách.",
+      "image_prompt": "Medium shot, a smiling barista handing a regular customer a loyalty stamp card and greeting him warmly",
+      "characters": [],
+      "overlay_label": "THẺ TÍCH ĐIỂM",
+      "overlay_value": "Ly thứ 10 miễn phí"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Một khách quen tháng ghé hai mươi lần, còn dẫn thêm bạn bè. Đó mới là quảng cáo bền nhất.",
+      "image_prompt": "Wide shot, a happy regular customer arriving with three friends, all greeted by name at the counter",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Hiểu rồi anh. Em giữ khách cũ cho chắc trước, rồi mới tính kéo khách mới.",
+      "image_prompt": "Close-up of Minh nodding with determination, writing notes in a small notebook",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Đúng. Giữ một khách cũ rẻ hơn rất nhiều so với kéo năm khách mới.",
+      "image_prompt": "Close-up of Minh and Anh Hoàng shaking hands across the table, warm light",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-",
+      "caption": "Giữ một khách cũ rẻ hơn kéo năm khách mới."
+    }
+  ]
+}

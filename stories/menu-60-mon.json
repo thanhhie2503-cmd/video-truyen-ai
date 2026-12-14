@@ -1,0 +1,111 @@
+{
+  "title": "Menu 60 món có giúp quán đông khách hơn?",
+  "summary": "Minh muốn thêm thật nhiều món cho khách dễ chọn. Anh Hoàng chỉ ra menu dài làm tồn kho, pha chế chậm và khách khó nhớ quán.",
+  "show_speaker": true,
+  "voices": {
+    "Minh": "Puck",
+    "Anh Hoàng": "Charon"
+  },
+  "speaker_styles": {
+    "Minh": "Read aloud in Vietnamese as a young worried male coffee shop owner, natural, not too fast:",
+    "Anh Hoàng": "Read aloud in Vietnamese as a calm, wise middle-aged man with a deep voice, slow and clear:"
+  },
+  "scene_padding": 0.9,
+  "art_style": "2D cartoon illustration, thick clean black outlines, flat bright saturated colors, soft cel shading, cozy modern Vietnamese small coffee shop interior with wooden tables, plants, warm lights, no watermark, no logo",
+  "characters": {
+    "Minh": "Minh, a Vietnamese coffee shop owner around 27, slim, messy short black hair, light stubble, wears a mustard yellow t-shirt and a dark brown barista apron",
+    "Anh Hoàng": "Anh Hoàng, an experienced Vietnamese businessman around 40, short neat black hair with grey at the temples, rectangular glasses, navy blue polo shirt, calm confident posture"
+  },
+  "scenes": [
+    {
+      "speaker": "Minh",
+      "narration": "Anh Hoàng, em mới làm menu mới nè. Sáu mươi món, khách muốn gì cũng có!",
+      "image_prompt": "Medium shot, Minh proudly holding up a very long fold-out menu that unrolls down to the floor, Anh Hoàng sitting at a table looking surprised",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "MENU MỚI CỦA MINH",
+      "overlay_value": "60 món"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Sáu mươi món thì em phải trữ bao nhiêu loại nguyên liệu?",
+      "image_prompt": "Close-up of Anh Hoàng raising one eyebrow, pointing at the long menu, coffee cup on the table",
+      "characters": [
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Dạ... chắc cũng gần trăm loại. Có món cả tuần không ai gọi.",
+      "image_prompt": "Medium shot inside a cramped storage room, shelves overloaded with many syrup bottles, fruit boxes and powder bags, Minh scratching his head",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "NGUYÊN LIỆU TỒN KHO",
+      "overlay_value": "~100 loại"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Đó là tiền nằm chết trong kho. Chưa kể nhân viên phải nhớ quá nhiều công thức, pha chậm, dễ sai.",
+      "image_prompt": "Montage medium shot, a confused barista surrounded by floating recipe cards, a line of impatient customers at the counter",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Khách nhìn menu dài cũng rối, chọn mãi không xong, rồi lại gọi ly quen thuộc.",
+      "image_prompt": "Medium shot, a young female customer staring at a giant menu board with a dizzy swirl above her head",
+      "characters": [],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Vậy em nên làm sao anh?",
+      "image_prompt": "Close-up of Minh looking thoughtful, holding the long menu loosely",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "",
+      "overlay_value": "-"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Mở sổ bán hàng ra. Xem mười món bán chạy nhất chiếm bao nhiêu doanh thu.",
+      "image_prompt": "Medium shot, Anh Hoàng and Minh looking at a laptop showing a bar chart where a few tall bars dominate",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "",
+      "overlay_value": ""
+    },
+    {
+      "speaker": "Minh",
+      "narration": "Trời, mười món mà chiếm gần tám mươi phần trăm doanh thu luôn!",
+      "image_prompt": "Close-up of Minh's surprised face lit by the laptop screen, eyes wide",
+      "characters": [
+        "Minh"
+      ],
+      "overlay_label": "10 MÓN BÁN CHẠY",
+      "overlay_value": "~80% doanh thu"
+    },
+    {
+      "speaker": "Anh Hoàng",
+      "narration": "Giữ món chủ lực, làm thật ngon, thật nhanh. Menu càng ngắn, khách càng dễ nhớ em.",
+      "image_prompt": "Wide shot, Minh hanging a new short clean menu board with only a few drinks, customers happily ordering quickly, Anh Hoàng giving a thumbs up",
+      "characters": [
+        "Minh",
+        "Anh Hoàng"
+      ],
+      "overlay_label": "MENU MỚI",
+      "overlay_value": "15 món",
+      "caption": "Menu càng ngắn, khách càng dễ nhớ bạn."
+    }
+  ]
+}
