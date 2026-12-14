@@ -1,0 +1,5 @@
+pillow>=10.0
+edge-tts>=6.1        # giọng đọc tiếng Việt miễn phí (Microsoft Edge)
+anthropic>=0.70      # (tùy chọn) viết kịch bản tự động bằng Claude
+openai>=1.50         # (tùy chọn) tạo ảnh bằng gpt-image-1
+google-genai>=1.0    # (tùy chọn) tạo ảnh bằng Gemini

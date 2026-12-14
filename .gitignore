@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+projects/*/build/
+projects/*/audio/
+*.mp4
+!assets/**/*.mp4
+projects/
