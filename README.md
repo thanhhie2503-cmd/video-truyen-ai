@@ -58,6 +58,7 @@ Chọn `image.provider` trong `channel.json`, hoặc truyền `--image-provider`
 | `manual` | không | Tạo file `prompts.txt`. Bạn dán từng prompt vào ChatGPT / Gemini / Bing Image Creator, lưu ảnh thành `projects/<ten>/images/scene_001.png`, `scene_002.png`... |
 | `openai` | `OPENAI_API_KEY` | gpt-image-1, tự động toàn bộ |
 | `gemini` | `GEMINI_API_KEY` | gemini-2.5-flash-image, tự động toàn bộ |
+| `drawn` | không | **Tự vẽ tranh hoạt hình bằng code**, miễn phí, nhân vật giống hệt nhau mọi cảnh. Mỗi cảnh cần trường `draw` (bối cảnh, nhân vật, biểu cảm, tư thế, đồ vật) — xem `studio/drawn.py` và ví dụ `stories/quan-ca-phe-giam-gia-50.json` |
 | `placeholder` | không | Ảnh tạm để thử dựng |
 
 ```bash

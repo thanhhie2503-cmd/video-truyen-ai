@@ -23,7 +23,27 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.28,
+            "expr": "worried",
+            "pose": "hold",
+            "sit": true,
+            "prop": "flyer"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.72,
+            "expr": "neutral",
+            "pose": "wave",
+            "flip": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -34,7 +54,27 @@
         "Anh Hoàng"
       ],
       "overlay_label": "KẾ HOẠCH CỦA MINH",
-      "overlay_value": "Giảm 50% cả tuần"
+      "overlay_value": "Giảm 50% cả tuần",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.27,
+            "expr": "talk",
+            "pose": "hold",
+            "sit": true,
+            "prop": "flyer"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.74,
+            "expr": "surprised",
+            "pose": "idle",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -44,7 +84,27 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.5,
+            "expr": "neutral",
+            "pose": "idle",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "mug",
+            "x": 0.78,
+            "y": 0.63
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -55,7 +115,38 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.22,
+            "expr": "worried",
+            "pose": "idle",
+            "sit": true
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.78,
+            "expr": "talk",
+            "pose": "point",
+            "sit": true,
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "thought",
+            "x": 0.3,
+            "y": 0.17,
+            "w": 330,
+            "h": 170,
+            "text": "Rẻ = Đông?",
+            "size": 44
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -66,7 +157,30 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": "-"
+      "overlay_value": "-",
+      "draw": {
+        "bg": "storage",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "surprised",
+            "pose": "hands_up"
+          }
+        ],
+        "props": [
+          {
+            "type": "boxes",
+            "x": 0.2,
+            "y": 0.66
+          },
+          {
+            "type": "boxes",
+            "x": 0.82,
+            "y": 0.66
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -74,7 +188,30 @@
       "image_prompt": "Montage style medium shot, a customer at the counter frowning at a hastily made sloppy iced drink with spilled foam, busy rushed atmosphere",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "khách nữ",
+            "x": 0.5,
+            "expr": "sad",
+            "pose": "hold",
+            "prop": "cup"
+          }
+        ],
+        "props": [
+          {
+            "type": "speech",
+            "x": 0.72,
+            "y": 0.14,
+            "w": 300,
+            "h": 130,
+            "text": "Pha vội quá...",
+            "size": 36
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -82,7 +219,27 @@
       "image_prompt": "Montage style medium shot, a tired young barista staff wiping sweat behind a counter crowded with empty cups and order slips, exhausted face",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "nhân viên",
+            "x": 0.5,
+            "expr": "worried",
+            "pose": "tired"
+          }
+        ],
+        "props": [
+          {
+            "type": "messy_cups",
+            "x": 0.5,
+            "y": 0.71,
+            "scale": 1.4
+          }
+        ],
+        "table": true
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -90,7 +247,37 @@
       "image_prompt": "Close-up of an open accounting ledger notebook on a table with red negative numbers and a downward red arrow, a calculator beside it, dramatic lighting",
       "characters": [],
       "overlay_label": "SỔ THU CHI",
-      "overlay_value": "LỖ"
+      "overlay_value": "LỖ",
+      "draw": {
+        "bg": "desk",
+        "props": [
+          {
+            "type": "ledger",
+            "x": 0.45,
+            "y": 0.42,
+            "scale": 1.5
+          },
+          {
+            "type": "calculator",
+            "x": 0.3,
+            "y": 0.68,
+            "scale": 1.4
+          },
+          {
+            "type": "label",
+            "x": 0.45,
+            "y": 0.18,
+            "text": "LỖ",
+            "size": 120,
+            "color": [
+              210,
+              40,
+              40
+            ],
+            "stroke": 6
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -100,7 +287,19 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": "-"
+      "overlay_value": "-",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "think",
+            "pose": "hold",
+            "prop": "flyer"
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -110,7 +309,32 @@
         "Minh"
       ],
       "overlay_label": "CÁCH MỚI",
-      "overlay_value": "Giữ giá + tăng giá trị"
+      "overlay_value": "Giữ giá + tăng giá trị",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.32,
+            "expr": "smile",
+            "pose": "point"
+          }
+        ],
+        "props": [
+          {
+            "type": "chalkboard",
+            "x": 0.73,
+            "y": 0.47,
+            "scale": 1.0
+          },
+          {
+            "type": "cookies",
+            "x": 0.73,
+            "y": 0.25,
+            "scale": 1.2
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -118,7 +342,41 @@
       "image_prompt": "Wide shot, the coffee shop now with several happy customers smiling, one customer enjoying a coffee with a small cookie on the saucer, warm cozy lighting",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "khách nữ",
+            "x": 0.28,
+            "expr": "happy",
+            "pose": "hold",
+            "sit": true,
+            "prop": "mug"
+          },
+          {
+            "who": "khách nam",
+            "x": 0.74,
+            "expr": "smile",
+            "pose": "idle",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "cookies",
+            "x": 0.62,
+            "y": 0.645,
+            "scale": 0.8
+          },
+          {
+            "type": "sparkle",
+            "x": 0.5,
+            "y": 0.2,
+            "scale": 1.5
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -130,11 +388,32 @@
       ],
       "overlay_label": "",
       "overlay_value": "-",
-      "caption": "Khách hàng không mua thứ rẻ nhất, họ mua thứ xứng đáng nhất."
+      "caption": "Khách hàng không mua thứ rẻ nhất, họ mua thứ xứng đáng nhất.",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.77,
+            "expr": "smile",
+            "pose": "cheers",
+            "flip": true,
+            "prop": "mug"
+          },
+          {
+            "who": "Minh",
+            "x": 0.25,
+            "expr": "happy",
+            "pose": "cheers",
+            "prop": "mug"
+          }
+        ]
+      }
     }
   ],
   "speaker_styles": {
     "Minh": "Read aloud in Vietnamese as a young worried male coffee shop owner, natural, not too fast:",
     "Anh Hoàng": "Read aloud in Vietnamese as a calm, wise middle-aged man with a deep voice, slow and clear:"
-  }
+  },
+  "zoom": 1.0
 }

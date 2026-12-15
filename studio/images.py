@@ -1,6 +1,8 @@
 """Tạo ảnh cho từng cảnh.
 
 provider:
+  drawn        - tự vẽ tranh hoạt hình bằng code (miễn phí, nhân vật giống hệt nhau mọi cảnh);
+                 mỗi cảnh cần trường "draw" (xem studio/drawn.py)
   placeholder  - ảnh tạm có chữ mô tả, để thử dựng video ngay (không cần khóa API)
   manual       - xuất file prompts.txt; bạn tự tạo ảnh bằng ChatGPT/Gemini/Midjourney...
                  rồi lưu vào images/scene_001.png, scene_002.png ...
@@ -104,6 +106,11 @@ def make_images(proj: Path, story: dict, channel: dict, provider: str | None = N
     for i, sc in enumerate(story["scenes"], 1):
         lines.append(f"===== {scene_name(i)}.png =====\n{full_prompt(sc, channel, story)}\n")
     (proj / "prompts.txt").write_text("\n".join(lines), encoding="utf-8")
+
+    if provider == "drawn":
+        from .drawn import make_drawn
+        make_drawn(proj, story, channel, only_missing, existing_image)
+        return
 
     if provider == "manual":
         missing = [i for i in range(1, len(story["scenes"]) + 1) if not existing_image(img_dir, i)]

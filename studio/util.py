@@ -101,7 +101,5 @@ def project_dir(story_path: Path) -> Path:
     data = load_json(story_path)
     d = ROOT / "projects" / slugify(data.get("title", story_path.stem))
     d.mkdir(parents=True, exist_ok=True)
-    target = d / "story.json"
-    if not target.exists():
-        shutil.copy(story_path, target)
+    shutil.copy(story_path, d / "story.json")  # luôn dùng bản kịch bản mới nhất
     return d

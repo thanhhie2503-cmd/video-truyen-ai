@@ -83,7 +83,7 @@ def draw_caption(d: ImageDraw.ImageDraw, text: str, size: tuple[int, int], font_
     font = ImageFont.truetype(font_path, int(72 * scale))
     lines = wrap_px(text, font, int(w * 0.8))
     lh = int(72 * scale * 1.3)
-    top = h * 0.42 - lh * len(lines) / 2
+    top = (h * 0.80 if h > w else h * 0.42) - lh * len(lines) / 2  # khung dọc: dưới nhân vật
     pad = int(30 * scale)
     widest = max(font.getlength(x) for x in lines)
     d.rounded_rectangle(((w - widest) / 2 - pad, top - pad, (w + widest) / 2 + pad,
@@ -117,7 +117,7 @@ def draw_overlay(label: str, value: str, watermark: str, size: tuple[int, int],
     if watermark:
         f_wm = ImageFont.truetype(font_path, int(26 * scale))
         tw = f_wm.getlength(watermark)
-        wm_y = h * 0.5 if h > w else h - 50 * scale  # khung dọc: giữa cạnh phải
+        wm_y = h * 0.095 if h > w else h - 50 * scale  # khung dọc: góc trên bên phải
         d.text((w - tw - 30 * scale, wm_y), watermark, font=f_wm,
                fill=(255, 255, 255, 200), stroke_width=2, stroke_fill=(0, 0, 0, 160))
     return img
@@ -132,7 +132,7 @@ def render_scene(i: int, image: Path, audio: Path, chunks: list[str], overlay_pn
     pad = channel.get("_story_padding", v.get("scene_padding", 0.35))
     dur = media_duration(audio) + pad
     n = math.ceil(dur * fps)
-    Z = v.get("zoom", 1.08)
+    Z = channel.get("_story_zoom", v.get("zoom", 1.08))
 
     # xen kẽ zoom vào / zoom ra cho đỡ nhàm
     z_expr = f"1+({Z}-1)*on/{n}" if i % 2 else f"{Z}-({Z}-1)*on/{n}"
@@ -181,6 +181,8 @@ def render(proj: Path, story: dict, channel: dict, start: int = 1, end: int | No
 
     if "scene_padding" in story:
         channel = {**channel, "_story_padding": story["scene_padding"]}
+    if "zoom" in story:  # 1.0 = ảnh tĩnh, không zoom
+        channel = {**channel, "_story_zoom": story["zoom"]}
     label = value = ""
     clips = []
     for i, sc in enumerate(scenes, 1):
@@ -205,8 +207,7 @@ def render(proj: Path, story: dict, channel: dict, start: int = 1, end: int | No
                      channel["overlay"], ov_font, sc.get("caption", "")).save(ov)
         chunks = split_chunks(sc["narration"], channel["subtitle"]["max_chars_per_chunk"])
         if sc.get("caption"):  # câu đã hiện chữ lớn giữa màn hình thì không lặp ở phụ đề
-            kept = [c for c in chunks if c.strip(" .") not in sc["caption"]]
-            chunks = kept or [" "]
+            chunks = [" "]
         if sc.get("speaker") and story.get("show_speaker", True) and chunks[0].strip():
             chunks[0] = f"{sc['speaker']}: {chunks[0]}"
         print(f"[{i}/{len(scenes)}] dựng cảnh...")
