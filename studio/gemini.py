@@ -28,12 +28,7 @@ def generate(model: str, body: dict, retries: int = 6) -> dict:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors="replace")
-            if e.code == 429 and "limit: 0" in msg:
-                raise SystemExit(
-                    f"Gói Gemini của bạn không cho dùng model {model} (giới hạn = 0). "
-                    "Cần bật thanh toán (billing) trong Google AI Studio, hoặc dùng --image-provider manual."
-                ) from e
-            if e.code == 429 and "per day" in msg:
+            if e.code == 429 and ("per day" in msg or "limit: 0" in msg):
                 raise DailyQuota(model)
             if e.code in (429, 500, 503) and attempt < retries - 1:
                 wait = 20 * (attempt + 1)
@@ -59,11 +54,17 @@ def image(prompt: str, aspect: str, model: str, ref_png: bytes | None = None) ->
     if ref_png:
         parts.append({"inlineData": {"mimeType": "image/png",
                                      "data": base64.b64encode(ref_png).decode()}})
-    resp = generate(model, {
-        "contents": [{"parts": parts}],
-        "generationConfig": {"responseModalities": ["IMAGE"],
-                             "imageConfig": {"aspectRatio": aspect}},
-    })
+    try:
+        resp = generate(model, {
+            "contents": [{"parts": parts}],
+            "generationConfig": {"responseModalities": ["IMAGE"],
+                                 "imageConfig": {"aspectRatio": aspect}},
+        })
+    except DailyQuota as e:
+        raise SystemExit(
+            f"Gói Gemini của bạn không còn lượt tạo ảnh với {model} (gói miễn phí = 0). "
+            "Bật thanh toán trong Google AI Studio, hoặc dùng --image-provider drawn / manual."
+        ) from e
     return inline_bytes(resp)[0]
 
 
