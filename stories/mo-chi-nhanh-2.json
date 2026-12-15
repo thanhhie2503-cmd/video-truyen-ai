@@ -26,7 +26,32 @@
         "Anh Hoàng"
       ],
       "overlay_label": "DOANH THU THÁNG NÀY",
-      "overlay_value": "+40%"
+      "overlay_value": "+40%",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.3,
+            "expr": "happy",
+            "pose": "wave"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.76,
+            "expr": "smile",
+            "pose": "idle"
+          }
+        ],
+        "props": [
+          {
+            "type": "sparkle",
+            "x": 0.3,
+            "y": 0.12,
+            "scale": 1.3
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -36,7 +61,27 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": "-"
+      "overlay_value": "-",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.5,
+            "expr": "think",
+            "pose": "idle",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "mug",
+            "x": 0.8,
+            "y": 0.63
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -46,7 +91,27 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "counter",
+        "table": true,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "worried",
+            "pose": "tired"
+          }
+        ],
+        "props": [
+          {
+            "type": "messy_cups",
+            "x": 0.5,
+            "y": 0.71,
+            "scale": 1.4
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -56,7 +121,21 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.5,
+            "expr": "talk",
+            "pose": "point",
+            "sit": true,
+            "flip": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -66,7 +145,20 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.6,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "surprised",
+            "pose": "idle",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -74,7 +166,36 @@
       "image_prompt": "Montage medium shot, a second coffee shop with confused staff, inconsistent drinks of different colors, a customer shaking head",
       "characters": [],
       "overlay_label": "CHECKLIST TRƯỚC KHI MỞ",
-      "overlay_value": "Công thức • Quy trình • Quản lý"
+      "overlay_value": "Công thức • Quy trình • Quản lý",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "nhân viên",
+            "x": 0.3,
+            "expr": "worried",
+            "pose": "idle"
+          },
+          {
+            "who": "khách nam",
+            "x": 0.74,
+            "expr": "sad",
+            "pose": "hold",
+            "prop": "cup"
+          }
+        ],
+        "props": [
+          {
+            "type": "speech",
+            "x": 0.68,
+            "y": 0.1,
+            "w": 380,
+            "h": 130,
+            "text": "Sao vị khác quán 1?",
+            "size": 36
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -84,7 +205,26 @@
         "Minh"
       ],
       "overlay_label": "KẾ HOẠCH MỚI",
-      "overlay_value": "3 tháng chạy thử"
+      "overlay_value": "3 tháng chạy thử",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "nữ quản lý",
+            "x": 0.3,
+            "expr": "smile",
+            "pose": "hold",
+            "prop": "binder"
+          },
+          {
+            "who": "Minh",
+            "x": 0.74,
+            "expr": "talk",
+            "pose": "point",
+            "flip": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -94,7 +234,35 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.26,
+            "expr": "happy",
+            "pose": "hold",
+            "sit": true,
+            "prop": "mug"
+          },
+          {
+            "who": "nữ quản lý",
+            "x": 0.76,
+            "expr": "smile",
+            "pose": "wave",
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "sparkle",
+            "x": 0.5,
+            "y": 0.15,
+            "scale": 1.3
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -106,7 +274,28 @@
       ],
       "overlay_label": "",
       "overlay_value": "-",
-      "caption": "Nhân bản quy trình, đừng nhân bản sự may mắn."
+      "caption": "Nhân bản quy trình, đừng nhân bản sự may mắn.",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.77,
+            "expr": "smile",
+            "pose": "cheers",
+            "flip": true,
+            "prop": "mug"
+          },
+          {
+            "who": "Minh",
+            "x": 0.25,
+            "expr": "happy",
+            "pose": "cheers",
+            "prop": "mug"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "zoom": 1.0
 }

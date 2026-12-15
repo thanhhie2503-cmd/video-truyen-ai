@@ -26,7 +26,35 @@
         "Anh Hoàng"
       ],
       "overlay_label": "NGÂN SÁCH QUẢNG CÁO",
-      "overlay_value": "20.000.000 đ"
+      "overlay_value": "20.000.000 đ",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.27,
+            "expr": "happy",
+            "pose": "hold",
+            "sit": true,
+            "prop": "phone"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.74,
+            "expr": "neutral",
+            "pose": "idle",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "sparkle",
+            "x": 0.25,
+            "y": 0.2,
+            "scale": 1.3
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -36,7 +64,27 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.5,
+            "expr": "think",
+            "pose": "chin",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "mug",
+            "x": 0.8,
+            "y": 0.63
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -46,7 +94,20 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "worried",
+            "pose": "chin",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -54,7 +115,47 @@
       "image_prompt": "Montage wide shot, the coffee shop overcrowded, long waiting line, a customer frowning while typing a bad review on her phone",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": "-"
+      "overlay_value": "-",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "khách nam",
+            "x": 0.25,
+            "expr": "worried",
+            "pose": "idle"
+          },
+          {
+            "who": "khách nữ",
+            "x": 0.52,
+            "expr": "sad",
+            "pose": "hold",
+            "prop": "phone"
+          },
+          {
+            "who": "nhân viên",
+            "x": 0.8,
+            "expr": "worried",
+            "pose": "tired"
+          }
+        ],
+        "props": [
+          {
+            "type": "speech",
+            "x": 0.5,
+            "y": 0.12,
+            "w": 320,
+            "h": 130,
+            "text": "Chờ 30 phút!",
+            "size": 40,
+            "color": [
+              200,
+              40,
+              40
+            ]
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -65,7 +166,26 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.26,
+            "expr": "talk",
+            "pose": "idle",
+            "sit": true
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.74,
+            "expr": "neutral",
+            "pose": "idle",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -73,7 +193,26 @@
       "image_prompt": "Medium shot, a smiling barista handing a regular customer a loyalty stamp card and greeting him warmly",
       "characters": [],
       "overlay_label": "THẺ TÍCH ĐIỂM",
-      "overlay_value": "Ly thứ 10 miễn phí"
+      "overlay_value": "Ly thứ 10 miễn phí",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "nhân viên",
+            "x": 0.3,
+            "expr": "smile",
+            "pose": "hold",
+            "prop": "card"
+          },
+          {
+            "who": "khách nam",
+            "x": 0.74,
+            "expr": "happy",
+            "pose": "wave",
+            "flip": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -81,7 +220,48 @@
       "image_prompt": "Wide shot, a happy regular customer arriving with three friends, all greeted by name at the counter",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "khách nam",
+            "x": 0.22,
+            "expr": "happy",
+            "pose": "wave"
+          },
+          {
+            "who": "khách nữ",
+            "x": 0.5,
+            "expr": "happy",
+            "pose": "idle"
+          },
+          {
+            "who": "nhân viên",
+            "x": 0.8,
+            "expr": "smile",
+            "pose": "wave",
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "speech",
+            "x": 0.68,
+            "y": 0.1,
+            "w": 330,
+            "h": 120,
+            "text": "Chào anh Tuấn!",
+            "size": 38
+          },
+          {
+            "type": "sparkle",
+            "x": 0.3,
+            "y": 0.12,
+            "scale": 1.2
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -91,7 +271,20 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.4,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "smile",
+            "pose": "write",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -103,7 +296,28 @@
       ],
       "overlay_label": "",
       "overlay_value": "-",
-      "caption": "Giữ một khách cũ rẻ hơn kéo năm khách mới."
+      "caption": "Giữ một khách cũ rẻ hơn kéo năm khách mới.",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.77,
+            "expr": "smile",
+            "pose": "cheers",
+            "flip": true,
+            "prop": "mug"
+          },
+          {
+            "who": "Minh",
+            "x": 0.25,
+            "expr": "happy",
+            "pose": "cheers",
+            "prop": "mug"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "zoom": 1.0
 }

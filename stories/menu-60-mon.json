@@ -26,7 +26,33 @@
         "Anh Hoàng"
       ],
       "overlay_label": "MENU MỚI CỦA MINH",
-      "overlay_value": "60 món"
+      "overlay_value": "60 món",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.27,
+            "expr": "happy",
+            "pose": "point"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.82,
+            "expr": "surprised",
+            "pose": "idle",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "menu_long",
+            "x": 0.6,
+            "y": 0.42,
+            "scale": 1.0
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -36,7 +62,28 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Anh Hoàng",
+            "x": 0.5,
+            "expr": "think",
+            "pose": "point",
+            "sit": true,
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "mug",
+            "x": 0.8,
+            "y": 0.63
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -46,7 +93,30 @@
         "Minh"
       ],
       "overlay_label": "NGUYÊN LIỆU TỒN KHO",
-      "overlay_value": "~100 loại"
+      "overlay_value": "~100 loại",
+      "draw": {
+        "bg": "storage",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "worried",
+            "pose": "chin"
+          }
+        ],
+        "props": [
+          {
+            "type": "boxes",
+            "x": 0.2,
+            "y": 0.66
+          },
+          {
+            "type": "boxes",
+            "x": 0.82,
+            "y": 0.66
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -54,7 +124,36 @@
       "image_prompt": "Montage medium shot, a confused barista surrounded by floating recipe cards, a line of impatient customers at the counter",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "counter",
+        "table": true,
+        "chars": [
+          {
+            "who": "nhân viên",
+            "x": 0.5,
+            "expr": "worried",
+            "pose": "tired"
+          }
+        ],
+        "props": [
+          {
+            "type": "messy_cups",
+            "x": 0.5,
+            "y": 0.71,
+            "scale": 1.4
+          },
+          {
+            "type": "thought",
+            "x": 0.3,
+            "y": 0.15,
+            "w": 360,
+            "h": 170,
+            "text": "Công thức số 47??",
+            "size": 36
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -62,7 +161,34 @@
       "image_prompt": "Medium shot, a young female customer staring at a giant menu board with a dizzy swirl above her head",
       "characters": [],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "khách nữ",
+            "x": 0.45,
+            "expr": "think",
+            "pose": "chin"
+          }
+        ],
+        "props": [
+          {
+            "type": "thought",
+            "x": 0.28,
+            "y": 0.14,
+            "w": 330,
+            "h": 160,
+            "text": "Uống gì đây...",
+            "size": 38,
+            "color": [
+              60,
+              60,
+              60
+            ]
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -72,7 +198,20 @@
         "Minh"
       ],
       "overlay_label": "",
-      "overlay_value": "-"
+      "overlay_value": "-",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.4,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "think",
+            "pose": "chin",
+            "sit": true
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -83,7 +222,35 @@
         "Anh Hoàng"
       ],
       "overlay_label": "",
-      "overlay_value": ""
+      "overlay_value": "",
+      "draw": {
+        "bg": "cafe",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.22,
+            "expr": "think",
+            "pose": "idle",
+            "sit": true
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.78,
+            "expr": "talk",
+            "pose": "point",
+            "sit": true,
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "laptop",
+            "x": 0.5,
+            "y": 0.645,
+            "scale": 0.9
+          }
+        ]
+      }
     },
     {
       "speaker": "Minh",
@@ -93,7 +260,36 @@
         "Minh"
       ],
       "overlay_label": "10 MÓN BÁN CHẠY",
-      "overlay_value": "~80% doanh thu"
+      "overlay_value": "~80% doanh thu",
+      "draw": {
+        "bg": "cafe",
+        "zoom": 1.5,
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.5,
+            "expr": "surprised",
+            "pose": "hands_up",
+            "sit": true
+          }
+        ],
+        "props": [
+          {
+            "type": "thought",
+            "x": 0.5,
+            "y": 0.1,
+            "w": 420,
+            "h": 150,
+            "text": "10 món = 80%!",
+            "size": 46,
+            "color": [
+              40,
+              140,
+              80
+            ]
+          }
+        ]
+      }
     },
     {
       "speaker": "Anh Hoàng",
@@ -105,7 +301,40 @@
       ],
       "overlay_label": "MENU MỚI",
       "overlay_value": "15 món",
-      "caption": "Menu càng ngắn, khách càng dễ nhớ bạn."
+      "caption": "Menu càng ngắn, khách càng dễ nhớ bạn.",
+      "draw": {
+        "bg": "counter",
+        "chars": [
+          {
+            "who": "Minh",
+            "x": 0.3,
+            "expr": "smile",
+            "pose": "point"
+          },
+          {
+            "who": "Anh Hoàng",
+            "x": 0.8,
+            "expr": "happy",
+            "pose": "wave",
+            "flip": true
+          }
+        ],
+        "props": [
+          {
+            "type": "menu_board",
+            "x": 0.5,
+            "y": 0.12,
+            "lines": [
+              "MENU MỚI",
+              "Cà phê sữa",
+              "Bạc xỉu",
+              "Trà đào"
+            ],
+            "scale": 0.85
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "zoom": 1.0
 }
